@@ -1,0 +1,31 @@
+Agentic AI represents a fundamental shift in artificial intelligence from content generation to autonomous action. While traditional Generative AI (like basic chatbots) functions in a "request-response" loop, Agentic AI acts as a digital worker capable of reasoning, planning, and executing multi-step tasks with minimal human intervention.
+Think of it this way: Generative AI is a talented writer you ask to draft a travel itinerary. Agentic AI is a travel agent who not only drafts the itinerary but also books the flights, handles the hotel cancellations, and adjusts the schedule when a flight is delayed—all based on a single goal you provided.
+
+The Core Architecture of Agentic AI
+To understand how these systems work, we must look at the internal "loop" that defines an agent. Unlike a standard software script that follows a linear If-Then logic, an agent operates in a continuous cycle of perception and action.
+
+1. The Reasoning Brain (LLM)
+At the center is a Large Language Model (LLM) that serves as the "cognitive engine." However, instead of just predicting the next word, it is prompted to follow reasoning frameworks like ReAct (Reason + Act). The model breaks a complex goal (e.g., "Research and buy the best laptop for video editing under $2000") into a task graph.
+
+2. Planning and Decomposition
+Agents don't just "do"; they strategize. They use two main types of planning:
+
+* Chain-of-Thought: Breaking the problem into sequential logical steps.
+* Sub-goal Decomposition: Splitting a massive project into smaller, manageable chunks that can sometimes be handed off to other specialized sub-agents.
+
+3. Memory Systems
+Autonomy requires context. Agents use two types of memory:
+
+* Short-term Memory: Often referred to as the "scratchpad," this tracks the immediate steps taken during a single task.
+* Long-term Memory: Usually implemented via Vector Databases or Knowledge Graphs, allowing the agent to remember user preferences or past successful strategies over weeks or months.
+
+4. Tool Use (Agency)
+This is what makes it "Agentic." Through APIs and "plugins," the AI can interact with the real world. It can search the live web, write and execute Python code to analyze a CSV, or log into a CRM to update a client’s status.
+
+Agentic AI vs. Generative AI
+The distinction is best understood through the lens of Agency.
+
+Generative AI (Reactive): You provide the input; it provides the output. It is a "stateless" tool that essentially ends its lifecycle once the text or image is generated.
+
+Agentic AI (Proactive): You provide a goal; it manages the process. It can "loop" back if it realizes a tool failed, self-correct its own errors, and continue working in the background while you are offline.
+
